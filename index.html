@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IranHub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header id="header">
+        <a href="/" target="_blank"><h2 class="header-title">IranHub</h2></a>
+        <nav>
+            <ul class="header-list">
+                <li><a href="#">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#content">Featured Contents</a></li>
+                <li><a href="#footer">About</a></li>
+            </ul>
+        </nav> 
+        <form class="search-form">
+        <input type="search" name="search" placeholder="Search content..." class="search-box" list="suggestion" autocomplete="off">
+            <datalist id="suggestion">
+                <option value="Iran">
+                <option value="Iranian Art">
+                <option value="Iranian Foods">
+                <option value="Cultures">
+                <option value="News to follow">
+            </datalist>
+        <button type="submit" class="search-btn">Search</button>
+        </form>
+    </header>
+    <main>
+        
+        <div class="welcome-box">
+            <h1 class="welcome-title">Welcome to IranHub</h1>
+            <h5 class="welcome-text">Discover amazing things in IRAN.</h5>
+            <button type="button" class="explore-btn">Start Exploring</button>
+        </div>
+
+        <div class="categories-container" id="categories">
+            <h2 class="categories-title">Popular Categories</h3>
+            <div class="categories-items">
+                <section class="item-box">
+                    <a href="/images/food.jpg" target="_blank"><img src="/images/food.jpg" alt="food" class="item-img"></a>
+                    <h4 class="item-title">Food</h4>
+                    <p class="categories-text">3,564 images</p>
+                </section>
+                <section class="item-box">
+                    <a href="/images/travel.jpg" target="_blank"><img src="/images/travel.jpg" alt="travel" class="item-img"></a>
+                    <h4 class="item-title">Travel</h4>
+                    <p class="categories-text">2,502 images</p>
+                </section>
+                <section class="item-box">
+                    <a href="/images/azadi-tower.jpg" target="_blank"><img src="images/azadi-tower.jpg" alt="azadi tower" class="item-img"></a>
+                    <h4 class="item-title">Amazing Places </h4>
+                    <p class="categories-text">1,158 images</p>
+                </section>
+                <section class="item-box">
+                    <a href="/images/art.jpg" target="_blank"><img src="/images/art.jpg" alt="art" class="item-img"></a>
+                    <h4 class="item-title">art</h4>
+                    <p class="categories-text">4.256 images</p>
+                </section>
+            </div>
+        </div>
+
+        <div class="content-container" id="content">
+            <h2 class="content-title">Featured Content</h2>
+            <div class="content-box">
+                <section class="content-item">
+                    <a href="/images/dance-in-iran.jpg" target="_blank"><img src="/images/dance-in-iran.jpg" alt="dance in Azadi square" class="content-img"></a>
+                    <div class="content-info-box">
+                        <h4 class="content-about">Amazing Places to go</h4>
+                        <p class="content-text">
+                        If you come to Iran, you will find so many interesting places 
+                        to visit that you have no idea how much you will enjoy it :)
+                        You will find kind people, historical locations, suprising art, and 
+                        stories full of old cultures.
+                        </p>
+                    </div>
+                </section>
+                <section class="content-item">
+                    <a href="/images/brave-girl.jpg" target="_blank"><img src="/images/brave-girl.jpg" alt="MAHSA-revelution" class="content-img"></a>
+                    <div class="content-info-box">
+                        <h4 class="content-about">Important News</h4>
+                        <p class="content-text">
+                        You can follow the newest news about IRAN and communicate with our supporting team.
+                        </p>
+                    </div>
+                </section>
+                <section class="content-item">
+                    <a href="/images/culture.jpg" target="_blank"><img src="/images/culture.jpg" alt="Iranian Culture" class="content-img"></a>
+                    <div class="content-info-box">
+                        <h4 class="content-about">Iranian Culture</h4>
+                        <p class="content-text">
+                        You can find the oldest and the most beautiful culture in Iran.
+                        So don't kill time and start to explore in IRAN.
+                        </p>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+    <footer id="footer">
+        <div class="footer-box">
+            <nav>
+            <ul  class="footer-list">
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms of Service</a></li>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="#">Help Center</a></li>
+                <li><a href="#">Community Guidlines</a></li>
+            </ul>
+        </nav>
+        <p>&copy; 2026 IranHub. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
